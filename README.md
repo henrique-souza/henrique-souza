@@ -1,6 +1,6 @@
 ### Hi there 🤙
 - 🤓 [![HackerRank](https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/h_s_s_henrique)
-- 📔 I’m currently learning [Delphi][delphi_projects]
+- 📔 I’m currently learning [C#][csharp_projects] and [React][react_projects]
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=henrique-souza&theme=ayu-mirage&layout=compact&langs_count=10)](https://github.com/henrique-souza?tab=repositories)
 <!--
@@ -31,3 +31,4 @@ Here are some ideas to get you started:
 [spotify]: https://spotify-github-profile.kittinanx.com/api/view?uid=22aaqwnwsca3lv62n6lido44i&cover_image=true&theme=natemoo-re&show_offline=true&bar_color=000000&bar_color_cover=true
 [react_projects]: https://github.com/henrique-souza?tab=repositories&q=&type=&language=javascript&sort=
 [delphi_projects]: https://github.com/henrique-souza/delphi_exercises
+[csharp_projects]: https://github.com/henrique-souza?tab=repositories&q=&type=&language=c%23&sort=
