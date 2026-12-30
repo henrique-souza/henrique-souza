@@ -1,6 +1,5 @@
 ### Hi there 🤙
-- 🤓 [![Hackerrank](https://img.shields.io/badge/Hackerrank-%232EC866.svg?style=for-the-badge&logo=HackerRank&logoColor=white&style=flat)](https://www.hackerrank.com/profile/h_s_s_henrique) e
-[![Exercism](https://img.shields.io/badge/Exercism-%23009CAB.svg?style=for-the-badge&logo=exercism&logoColor=white&style=flat)](https://www.hackerrank.com/profile/h_s_s_henrique)
+- 🤓 [![Hackerrank](https://img.shields.io/badge/Hackerrank-%232EC866.svg?style=for-the-badge&logo=HackerRank&logoColor=white&style=flat)](https://www.hackerrank.com/profile/h_s_s_henrique)
 - 📔 I’m currently learning [C#][csharp_projects] and [React][react_projects]
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=henrique-souza&layout=compact&hide_title=true&langs_count=10&disable_animations=true&theme=dark_github&hide=CSS)](https://github-stats-extended.vercel.app/api/top-langs?username=henrique-souza&layout=compact&hide_title=true&langs_count=10&disable_animations=true&theme=dark_github)
